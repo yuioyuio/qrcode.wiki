@@ -7,3 +7,7 @@ https://github.com/Medium/phantomjs/issues/19
 vagrant and ubuntu does not support symlinks during npm install
 
 https://github.com/npm/npm/issues/7308
+
+actually, not supporting symlinks is an issue, it needs to be turned on for npm install to complete properly, I had issues running babel-node before doing this
+
+https://github.com/npm/npm/issues/992
