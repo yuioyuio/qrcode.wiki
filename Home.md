@@ -18,11 +18,11 @@ Followed the instructions from https://docs.docker.com/engine/installation/linux
 
 # Mongo Container
 
-Start a mongoDB instance
+Start a mongoDB container
 
 https://hub.docker.com/_/mongo/
 
-Start an admin console container, allows you to create collections and documents
+Start an mongoDB admin console container, allows you to create collections and documents
 
 https://hub.docker.com/_/mongo-express/
 
