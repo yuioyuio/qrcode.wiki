@@ -22,6 +22,10 @@ Start a mongoDB container
 
 https://hub.docker.com/_/mongo/
 
+Use this command if you want to connect Robomongo from outside the VM
+
+`docker run -p 27017:27017 --name mongo_instance_001 -d mongo`
+
 Start an mongoDB admin console container, allows you to create collections and documents
 
 https://hub.docker.com/_/mongo-express/
