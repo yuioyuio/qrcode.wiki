@@ -28,5 +28,6 @@ https://hub.docker.com/_/mongo-express/
 
 Mapped ports in my VagrantFile
 
-`config.vm.network "forwarded_port", guest: 27017, host: 27017`
-`config.vm.network "forwarded_port", guest: 8081, host: 8081`
+`config.vm.network "forwarded_port", guest: 27017, host: 27017
+
+config.vm.network "forwarded_port", guest: 8081, host: 8081`
