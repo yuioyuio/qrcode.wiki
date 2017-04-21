@@ -30,3 +30,14 @@ Mapped ports in my VagrantFile
 
     config.vm.network "forwarded_port", guest: 27017, host: 27017
     config.vm.network "forwarded_port", guest: 8081, host: 8081
+
+# Robomongo
+
+Unsure how to connect robomongo to the mongo container running inside the vagrant VM, I think an SSH tunnel needs to be set up. It may be possible just to have a SSH tunnel container that does the heavy lifting.
+
+Potential ideas
+
+- https://github.com/kingsquare/docker-tunnel
+- http://stackoverflow.com/questions/35720529/connect-robomongo-to-mongodb-docker-container
+- https://docs.docker.com/engine/examples/running_ssh_service/
+- https://docs.docker.com/engine/examples/mongodb/
