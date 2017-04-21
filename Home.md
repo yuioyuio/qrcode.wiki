@@ -13,12 +13,20 @@ actually, not supporting symlinks is an issue, it needs to be turned on for npm 
 https://github.com/npm/npm/issues/992
 
 # Docker
+
 Followed the instructions from https://docs.docker.com/engine/installation/linux/ubuntu/
+
 # Mongo Container
+
 Start a mongoDB instance
+
 https://hub.docker.com/_/mongo/
+
 Start an admin console container, allows you to create collections and documents
+
 https://hub.docker.com/_/mongo-express/
+
 Mapped ports in my VagrantFile
-  config.vm.network "forwarded_port", guest: 27017, host: 27017
-  config.vm.network "forwarded_port", guest: 8081, host: 8081
+
+`config.vm.network "forwarded_port", guest: 27017, host: 27017
+config.vm.network "forwarded_port", guest: 8081, host: 8081`
